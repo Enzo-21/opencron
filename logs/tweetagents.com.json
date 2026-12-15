@@ -39,6 +39,13 @@
       "ok": false,
       "durationMs": 195,
       "bodySnippet": "The deployment could not be found on Vercel.\n\nDEPLOYMENT_NOT_FOUND\n\npdx1::v7f2s-1797366300166-2a434165bd9c\n"
+    },
+    {
+      "ts": 1797376800217,
+      "status": 404,
+      "ok": false,
+      "durationMs": 191,
+      "bodySnippet": "The deployment could not be found on Vercel.\n\nDEPLOYMENT_NOT_FOUND\n\npdx1::s5zdm-1797376800172-b83a7350396f\n"
     }
   ]
 }
