@@ -25,6 +25,13 @@
       "ok": true,
       "durationMs": 414,
       "bodySnippet": "<!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" href=\"/_next/static/media/0ecabae3741772cf-s.p.woff2\" as=\"font\" crossorigin=\"\" type=\"font/woff2\"/><link rel=\"preload\" href=\"/_next/static/media/bb3ef058b751a6ad-s.p.woff2\" as=\"font\" crossorigin=\"\" type=\"font/woff2\"/><link rel=\"stylesheet\" href=\"/_next/static/css/77375cfb3011dbd3.css\" data-precedence=\"next\"/><link rel=\"preload\" as=\"script\" fetchPriority=\"low\" href=\"/_next/static/chunks/webpack-471fc6a172efd565.js\"/><script src=\"/_next/static/chunks/fd9d1056-9f91b5e418130764.js\" async=\"\"></script><script src=\"/_next/static/chunks/117-6d3152f80147ba9e.js\" async=\"\"></script><script src=\"/_next/static/chunks/main-app-2dcde4753ea0d175.js\" async=\"\"></script><script src=\"/_next/static/chunks/app/page-bbc9d8511b1cfd4c.js\" async=\"\"></script><meta name=\"theme-color\" content=\"#000000\"/><link rel=\"icon\" href=\"/icon-192x192.png\" sizes=\"192x192\" type=\"image/png\"/><link rel=\"fav"
+    },
+    {
+      "ts": 1797361500171,
+      "status": 200,
+      "ok": true,
+      "durationMs": 165,
+      "bodySnippet": "<!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" href=\"/_next/static/media/0ecabae3741772cf-s.p.woff2\" as=\"font\" crossorigin=\"\" type=\"font/woff2\"/><link rel=\"preload\" href=\"/_next/static/media/bb3ef058b751a6ad-s.p.woff2\" as=\"font\" crossorigin=\"\" type=\"font/woff2\"/><link rel=\"stylesheet\" href=\"/_next/static/css/77375cfb3011dbd3.css\" data-precedence=\"next\"/><link rel=\"preload\" as=\"script\" fetchPriority=\"low\" href=\"/_next/static/chunks/webpack-471fc6a172efd565.js\"/><script src=\"/_next/static/chunks/fd9d1056-9f91b5e418130764.js\" async=\"\"></script><script src=\"/_next/static/chunks/117-6d3152f80147ba9e.js\" async=\"\"></script><script src=\"/_next/static/chunks/main-app-2dcde4753ea0d175.js\" async=\"\"></script><script src=\"/_next/static/chunks/app/page-bbc9d8511b1cfd4c.js\" async=\"\"></script><meta name=\"theme-color\" content=\"#000000\"/><link rel=\"icon\" href=\"/icon-192x192.png\" sizes=\"192x192\" type=\"image/png\"/><link rel=\"fav"
     }
   ]
 }
